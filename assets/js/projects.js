@@ -4,6 +4,30 @@
    ========================================================================== */
 
 const projectsData = [
+     {
+    id: "PharmaPulse",
+    title: "PharmaPulse, ML-powered Pharmacy Demand, Expiry & Inventory Intelligence Platform",
+    category: "ai",
+    categoryLabel: "AI / Machine Learning",
+    shortDesc: "Developed PharmaPulse, an ML-powered Pharmacy Demand, Expiry & Inventory Intelligence Platform using React.js, FastAPI, ML Models, and Scikit-Learn.",
+    description: "An ML-powered Pharmacy Demand, Expiry & Inventory Intelligence Platform. The platform features 4 ML modules: Demand Forecasting, Expiry Risk Analysis, Stockout Prediction, and Sales Behaviour Clustering.",
+    skills: ["Python", "FastAPI", "ML Models", "NumPy", "Pandas", "React.js", "REST APIs", "Recharts"],
+    github: "https://github.com/Mohsi777999/PharmaPulse-ML-Project.git",
+    live: "https://github.com/Mohsi777999/PharmaPulse-ML-Project.git",
+    images: [
+      "assets/images/projects/1.PNG",
+      "assets/images/projects/2.PNG",
+      "assets/images/projects/3.PNG",
+      "assets/images/projects/4.PNG",
+      "assets/images/projects/5.PNG",
+      "assets/images/projects/6.PNG",
+      "assets/images/projects/7.PNG",
+      "assets/images/projects/8.PNG",
+      "assets/images/projects/9.PNG",
+      "assets/images/projects/10.PNG"
+    ],
+    video: null
+  },
   {
     id: "supplysense",
     title: "SupplySense — AI-Powered Enterprise Procurement & Supply Chain Intelligence Platform",
